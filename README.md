@@ -2,7 +2,7 @@
 
 **Senior Software Engineer at Justdial** · **Bengaluru, India**
 
-Building fast, maintainable web systems in production — and practical local-AI automation pipelines on the side. Previously spent 3 years in Java development at TCS. B.E. in Electronics & Communication Engineering from Kalasalingam Institute of Technology.
+Building fast, maintainable web systems in production — and practical local-AI automation pipelines on the side.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kesav-swe/)
 [![Medium](https://img.shields.io/badge/Medium-@vanthiya__thevan-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@vanthiya_thevan)
